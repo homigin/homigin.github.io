@@ -1,32 +1,5 @@
 window.ORTHO_EVENTS = [
   {
-    "date": "2026-10-24",
-    "title": "台灣骨科創傷醫學會第十屆理事、監事選舉結果公告",
-    "source": "TOTA 台灣骨科創傷醫學會",
-    "cat": "創傷",
-    "place": "原公告",
-    "url": "https://www.tota.org.tw/%e5%8f%b0%e7%81%a3%e9%aa%a8%e7%a7%91%e5%89%b5%e5%82%b7%e9%86%ab%e5%ad%b8%e6%9c%83%e7%ac%ac%e5%8d%81%e5%b1%86%e7%90%86%e4%ba%8b%e3%80%81%e7%9b%a3%e4%ba%8b%e9%81%b8%e8%88%89%e7%b5%90%e6%9e%9c%e5%85%ac/",
-    "mode": "實體"
-  },
-  {
-    "date": "2026-10-24",
-    "title": "繼續閱讀",
-    "source": "TOTA 台灣骨科創傷醫學會",
-    "cat": "創傷",
-    "place": "原公告",
-    "url": "https://www.tota.org.tw/%e5%8f%b0%e7%81%a3%e9%aa%a8%e7%a7%91%e5%89%b5%e5%82%b7%e9%86%ab%e5%ad%b8%e6%9c%83%e7%ac%ac%e5%8d%81%e5%b1%86%e5%b8%b8%e5%8b%99%e7%90%86%e7%9b%a3%e4%ba%8b%e6%9a%a8%e7%90%86%e4%ba%8b%e9%95%b7%e9%81%b8/",
-    "mode": "實體"
-  },
-  {
-    "date": "2026-10-27",
-    "title": "2026/10/27 臺北榮總骨科部手外科 特別講座",
-    "source": "TSSH 台灣手外科醫學會",
-    "cat": "手外科",
-    "place": "原公告",
-    "url": "https://handsurgery.com.tw/2026-10-27-%e8%87%ba%e5%8c%97%e6%a6%ae%e7%b8%bd%e9%aa%a8%e7%a7%91%e9%83%a8%e6%89%8b%e5%a4%96%e7%a7%91-%e7%89%b9%e5%88%a5%e8%ac%9b%e5%ba%a7/",
-    "mode": "實體"
-  },
-  {
     "date": "2026-11-01",
     "title": "賀！張毓翰醫師榮任第十八屆中華民國關節重建醫學會理事長",
     "source": "JRS 台灣關節重建醫學會",
@@ -36,21 +9,21 @@ window.ORTHO_EVENTS = [
     "mode": "實體"
   },
   {
-    "date": "2026-11-10",
-    "title": "骨盆創傷手術實戰進階！第7屆 Advanced Pelvic Simulation Surgery Workshop 熱烈登場！(已截止報名)",
-    "source": "TOTA 台灣骨科創傷醫學會",
-    "cat": "創傷",
-    "place": "原公告",
-    "url": "https://www.tota.org.tw/%e9%aa%a8%e7%9b%86%e5%89%b5%e5%82%b7%e6%89%8b%e8%a1%93%e5%af%a6%e6%88%b0%e9%80%b2%e9%9a%8e%ef%bc%81%e7%ac%ac7%e5%b1%86-advanced-pelvic-simulation-surgery-workshop-%e7%86%b1%e7%83%88%e7%99%bb%e5%a0%b4/",
-    "mode": "lab"
-  },
-  {
     "date": "2026-11-17",
     "title": "台灣關節重建醫學會獲選2026 AAHKS 年會Guest Society，二十餘位醫師赴美交流",
     "source": "JRS 台灣關節重建醫學會",
     "cat": "關節重建",
     "place": "原公告",
     "url": "https://jrs.org.tw/2026-aahks-guest-society/",
+    "mode": "實體"
+  },
+  {
+    "date": "2026-11-27",
+    "title": "2027年度香港國際腕關節鏡工作坊及研討會（Hong Kong International Wrist Arthroscopy Workshop and Seminar）",
+    "source": "TSSH 台灣手外科醫學會",
+    "cat": "運動醫學",
+    "place": "原公告",
+    "url": "https://handsurgery.com.tw/2027%e5%b9%b4%e5%ba%a6%e9%a6%99%e6%b8%af%e5%9c%8b%e9%9a%9b%e8%85%95%e9%97%9c%e7%af%80%e9%8f%a1%e5%b7%a5%e4%bd%9c%e5%9d%8a%e5%8f%8a%e7%a0%94%e8%a8%8e%e6%9c%83%ef%bc%88hong-kong-international-wrist-arth/",
     "mode": "實體"
   },
   {
@@ -64,29 +37,11 @@ window.ORTHO_EVENTS = [
   },
   {
     "date": "2026-11-28",
-    "title": "台灣電腦輔助⾻科⼿術學會【台灣電腦輔助⾻科⼿術學會2026年度學術研討會-2026 Annual meeting of CAOS – Taiwan International congress on Computer-assisted Orthopedic surgery】台灣電",
-    "source": "TOA 台灣骨科醫學會",
-    "cat": "綜合",
-    "place": "台中 林酒店 台灣廳",
-    "url": "https://bone.org.tw/education/events/11677/",
-    "mode": "實體"
-  },
-  {
-    "date": "2026-11-28",
-    "title": "台灣顯微重建外科醫學會【Taiwan Society for Reconstructive Microsurgery 2026 Annual Meeting Legacy and Innovation: Shaping the Future of Microsurgery】",
-    "source": "TOA 台灣骨科醫學會",
-    "cat": "綜合",
-    "place": "張榮發基金會國際會議中心801會議室",
-    "url": "https://bone.org.tw/education/events/11634/",
-    "mode": "實體"
-  },
-  {
-    "date": "2026-11-29",
-    "title": "神經肌肉骨骼超音波工作坊—2026進階班115.11.29(共7時)(7點)",
-    "source": "復健醫學會 MSK / sports / pain",
-    "cat": "超音波",
+    "title": "2026/11/28-29 Taiwan Society for Reconstructive Microsurgery 2026 Annual Meeting – Legacy and Innovation: Shaping the Future of Microsurgery",
+    "source": "TSSH 台灣手外科醫學會",
+    "cat": "手外科",
     "place": "原公告",
-    "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4572.html",
+    "url": "https://handsurgery.com.tw/taiwan-society-for-reconstructive-microsurgery-2026-annual-meeting-legacy-and-innovation-shaping-the-future-of-microsurgery/",
     "mode": "實體"
   },
   {
@@ -144,12 +99,39 @@ window.ORTHO_EVENTS = [
     "mode": "實體"
   },
   {
+    "date": "2026-12-12",
+    "title": "2026年 Prolotherapy of Shoulder 肩關節增生療法115.12.12(共1時)(0.5點)",
+    "source": "復健醫學會 MSK / sports / pain",
+    "cat": "肩肘",
+    "place": "原公告",
+    "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4582.html",
+    "mode": "線上"
+  },
+  {
+    "date": "2026-12-13",
+    "title": "肌筋膜疼痛評估與治療: 臨床實務工作坊(下)115.12.13(共6時40分)(3.5點)",
+    "source": "復健醫學會 MSK / sports / pain",
+    "cat": "疼痛",
+    "place": "原公告",
+    "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4567.html",
+    "mode": "實體"
+  },
+  {
     "date": "2026-12-19",
     "title": "台灣運動醫學學會【2026台灣運動醫學學會年度⼯作坊-運動處方 ＆ 肌能系貼紮】",
     "source": "TOA 台灣骨科醫學會",
     "cat": "運動醫學",
     "place": "集思竹科會議中心2F達爾文廳",
     "url": "https://bone.org.tw/education/events/11664/",
+    "mode": "實體"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "2026台灣運動醫學學會年度工作坊-運動處方&肌能系貼紮115.12.19(6時40分)(3.5點)",
+    "source": "復健醫學會 MSK / sports / pain",
+    "cat": "運動醫學",
+    "place": "原公告",
+    "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4565.html",
     "mode": "實體"
   },
   {
@@ -169,6 +151,15 @@ window.ORTHO_EVENTS = [
     "place": "花蓮慈濟醫院",
     "url": "https://bone.org.tw/education/events/11648/",
     "mode": "實體"
+  },
+  {
+    "date": "2027-01-09",
+    "title": "2027/01/09 第十九屆第二次CME (II) – Contemporary Elbow Surgery：Arthroscopy & Trauma (實體及線上課程)",
+    "source": "TSSH 台灣手外科醫學會",
+    "cat": "運動醫學",
+    "place": "原公告",
+    "url": "https://handsurgery.com.tw/2027-01-09-%e7%ac%ac%e5%8d%81%e4%b9%9d%e5%b1%86%e7%ac%ac%e4%ba%8c%e6%ac%a1cme-ii-contemporary-elbow-surgery%ef%bc%9aarthroscopy-trauma-%e5%af%a6%e9%ab%94%e5%8f%8a%e7%b7%9a%e4%b8%8a%e8%aa%b2/",
+    "mode": "線上"
   },
   {
     "date": "2027-07-25",
