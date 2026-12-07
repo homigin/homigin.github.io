@@ -1,15 +1,15 @@
 window.ORTHO_WEBINARS = [
   {
-    "date": "2026-11-30",
-    "title": "THE GLOBAL PJI FORUM: PATHOGENS, PATIENTS AND PRACTICE ",
+    "date": "2027-02-03",
+    "title": "EFORT EDUCATIONAL WEBINAR OCTOBER 2026 EFORT Webinar | EBOT EXAM: ARE YOU READY FOR ASSESSMENT? Wednesday 03 February 2027 | 19:00-20:00 CET",
     "source": "EFORT",
-    "cat": "Webinar",
+    "cat": "創傷",
     "place": "線上",
-    "url": "https://efort.webinargeek.com/20261130",
+    "url": "https://efort.webinargeek.com/20270203",
     "mode": "線上"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "title": "AO Spine / Trauma / Recon webinars search",
     "source": "AO Foundation",
     "cat": "Webinar",
