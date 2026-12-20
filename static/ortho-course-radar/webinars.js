@@ -1,15 +1,24 @@
 window.ORTHO_WEBINARS = [
   {
     "date": "2027-02-03",
-    "title": "EFORT EDUCATIONAL WEBINAR OCTOBER 2026 EFORT Webinar | EBOT EXAM: ARE YOU READY FOR ASSESSMENT? Wednesday 03 February 2027 | 19:00-20:00 CET",
+    "title": "EBOT EXAM: ARE YOU READY FOR ASSESSMENT? Wednesday 03 February 2027 | 19:00-20:00 CET | Free-of-charge online registration",
     "source": "EFORT",
-    "cat": "創傷",
+    "cat": "Webinar",
     "place": "線上",
     "url": "https://efort.webinargeek.com/20270203",
     "mode": "線上"
   },
   {
-    "date": "2026-12-14",
+    "date": "2027-01-25",
+    "title": "THE FUTURE OF SPINE SURGERY IS INTELLIGENT – EFORT DIGITALISATION & AI IN ORTHOPAEDICS & TRAUMATOLOGY SERIES ",
+    "source": "EFORT",
+    "cat": "創傷",
+    "place": "線上",
+    "url": "https://efort.webinargeek.com/20270125",
+    "mode": "線上"
+  },
+  {
+    "date": "2026-12-20",
     "title": "AO Spine / Trauma / Recon webinars search",
     "source": "AO Foundation",
     "cat": "Webinar",

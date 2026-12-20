@@ -1,14 +1,5 @@
 window.ORTHO_EVENTS = [
   {
-    "date": "2026-11-17",
-    "title": "台灣關節重建醫學會獲選2026 AAHKS 年會Guest Society，二十餘位醫師赴美交流",
-    "source": "JRS 台灣關節重建醫學會",
-    "cat": "關節重建",
-    "place": "原公告",
-    "url": "https://jrs.org.tw/2026-aahks-guest-society/",
-    "mode": "實體"
-  },
-  {
     "date": "2026-11-27",
     "title": "2027年度香港國際腕關節鏡工作坊及研討會（Hong Kong International Wrist Arthroscopy Workshop and Seminar）",
     "source": "TSSH 台灣手外科醫學會",
@@ -42,42 +33,6 @@ window.ORTHO_EVENTS = [
     "cat": "脊椎",
     "place": "原公告",
     "url": "https://www.pmr.org.tw/hot/hot_info.asp?/535.html",
-    "mode": "實體"
-  },
-  {
-    "date": "2026-12-19",
-    "title": "台灣運動醫學學會【2026台灣運動醫學學會年度⼯作坊-運動處方 ＆ 肌能系貼紮】",
-    "source": "TOA 台灣骨科醫學會",
-    "cat": "運動醫學",
-    "place": "集思竹科會議中心2F達爾文廳",
-    "url": "https://bone.org.tw/education/events/11664/",
-    "mode": "實體"
-  },
-  {
-    "date": "2026-12-19",
-    "title": "2026台灣運動醫學學會年度工作坊-運動處方&肌能系貼紮115.12.19(6時40分)(3.5點)",
-    "source": "復健醫學會 MSK / sports / pain",
-    "cat": "運動醫學",
-    "place": "原公告",
-    "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4565.html",
-    "mode": "實體"
-  },
-  {
-    "date": "2026-12-20",
-    "title": "社團法人台灣中西醫結合復健醫學會【超音波解剖暨臨床實戰經驗分享工作坊】",
-    "source": "TOA 台灣骨科醫學會",
-    "cat": "超音波",
-    "place": "台北維醫診所",
-    "url": "https://bone.org.tw/education/events/11583/",
-    "mode": "實體"
-  },
-  {
-    "date": "2026-12-20",
-    "title": "骨科暨復健科再生醫學論壇115.12.20(共2時)(1點)",
-    "source": "復健醫學會 MSK / sports / pain",
-    "cat": "復健相關",
-    "place": "原公告",
-    "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4583.html",
     "mode": "實體"
   },
   {
@@ -123,6 +78,24 @@ window.ORTHO_EVENTS = [
     "cat": "綜合",
     "place": "張榮發基金會國際會議中心",
     "url": "https://bone.org.tw/education/events/11687/",
+    "mode": "實體"
+  },
+  {
+    "date": "2027-01-16",
+    "title": "台灣脊椎外科醫學會【【台灣脊椎外科醫學會 2027脊椎醫學研習營】】",
+    "source": "TOA 台灣骨科醫學會",
+    "cat": "脊椎",
+    "place": "林口長庚紀念醫院兒童大樓K棟12樓第三會議廳",
+    "url": "https://bone.org.tw/education/events/11701/",
+    "mode": "實體"
+  },
+  {
+    "date": "2027-01-16",
+    "title": "TBMJ 骨骼優化論壇-骨肌關新視野(南區) 116.01.16(共1時30分)(0.75點)",
+    "source": "復健醫學會 MSK / sports / pain",
+    "cat": "骨鬆",
+    "place": "原公告",
+    "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4595.html",
     "mode": "實體"
   },
   {
