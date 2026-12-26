@@ -36,15 +36,6 @@ window.ORTHO_EVENTS = [
     "mode": "實體"
   },
   {
-    "date": "2026-12-24",
-    "title": "高雄市立民生醫院【全人工膝關節置換術後,股骨骨折合併脛骨元件鬆動的案例討論】",
-    "source": "TOA 台灣骨科醫學會",
-    "cat": "關節重建",
-    "place": "高雄市高齡整合長期照護中心10樓會議室",
-    "url": "https://bone.org.tw/education/events/11694/",
-    "mode": "實體"
-  },
-  {
     "date": "2027-01-08",
     "title": "屏基醫療財團法人屏東基督教醫院【脊椎手術發展趨勢】屏基醫療財團法人屏東基督教醫院",
     "source": "TOA 台灣骨科醫學會",
@@ -91,12 +82,30 @@ window.ORTHO_EVENTS = [
   },
   {
     "date": "2027-01-16",
-    "title": "TBMJ 骨骼優化論壇-骨肌關新視野(南區) 116.01.16(共1時30分)(0.75點)",
-    "source": "復健醫學會 MSK / sports / pain",
+    "title": "台灣骨鬆肌少關節防治學會【TBMJ 骨骼優化論壇-骨肌關新視野(南區)】",
+    "source": "TOA 台灣骨科醫學會",
     "cat": "骨鬆",
-    "place": "原公告",
-    "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4595.html",
+    "place": "高雄洲際酒店 3樓大宴會廳 I",
+    "url": "https://bone.org.tw/education/events/11703/",
     "mode": "實體"
+  },
+  {
+    "date": "2027-01-16",
+    "title": "臺大醫院骨科部 【中華民國骨科醫學會北區月會暨教研合作醫院學術論文發表會】",
+    "source": "TOA 台灣骨科醫學會",
+    "cat": "研究",
+    "place": "臺大醫學院 101講堂",
+    "url": "https://bone.org.tw/education/events/11705/",
+    "mode": "實體"
+  },
+  {
+    "date": "2027-01-17",
+    "title": "台灣區域麻醉暨止痛醫學會【疼痛擂台 9 ：真實病人工作坊 - 膝病實戰】",
+    "source": "TOA 台灣骨科醫學會",
+    "cat": "疼痛",
+    "place": "中山醫學大學附設醫院 汝川大樓17樓1702會議室",
+    "url": "https://bone.org.tw/education/events/11704/",
+    "mode": "lab"
   },
   {
     "date": "2027-01-22",
