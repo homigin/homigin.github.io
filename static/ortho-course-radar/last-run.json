@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T23:06:00",
-  "events": 15,
+  "updated": "2026-12-28T00:59:24",
+  "events": 50,
   "announcements": 19,
   "webinars": 24,
   "errors": {},
@@ -9,5 +9,6 @@
     "Cadaver Lab / Simulation Center：多數已由 TOA 學術活動頁 keyword 部分涵蓋",
     "Resident Camp / Young Surgeon Forum / Fellowship announcement：需要指定可公開抓的入口頁",
     "ESSKA：目前公開頁 Cloudflare challenge，先不放進 weekly scraper"
-  ]
+  ],
+  "events_source": "weekly-monitor"
 }

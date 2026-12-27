@@ -217,6 +217,22 @@
       color: var(--muted);
       font-size: 14px;
     }
+    .event-details {
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: 14px;
+      overflow-wrap: anywhere;
+    }
+    .event-details summary { cursor: pointer; color: var(--brand); width: fit-content; }
+    .event-details dl {
+      display: grid;
+      grid-template-columns: max-content minmax(0, 1fr);
+      gap: 4px 12px;
+      margin: 8px 0 0;
+    }
+    .event-details dt { font-weight: 700; }
+    .event-details dd { margin: 0; }
+    .event-details a { text-decoration: underline; }
     .meta-item {
       display: inline-flex;
       max-width: min(100%, 520px);
@@ -500,7 +516,7 @@
       const q = $("q").value.trim().toLowerCase();
       const from = $("from").value;
       const today = todayISO();
-      return (!q || `${e.title} ${e.source} ${e.cat} ${e.place}`.toLowerCase().includes(q))
+      return (!q || `${e.title} ${e.source} ${e.cat} ${e.place} ${e.target_audience || ""} ${e.cme || ""}`.toLowerCase().includes(q))
         && (!from || e.date >= from)
         && (!$("hideExpired").checked || (e.end_date || e.date) >= today)
         && inTimeRange(e.date)
@@ -576,6 +592,25 @@
       return place.length > 72 ? `${place.slice(0, 72)}…` : place;
     }
 
+    function eventDetails(e) {
+      const fields = [
+        ["時間", e.time],
+        ["對象", e.target_audience],
+        ["截止", e.deadline],
+        ["費用", e.fee],
+        ["CME", e.cme]
+      ].filter(([, value]) => value);
+      if (e.registration_url && e.registration_url !== e.url) {
+        fields.push(["報名", "registration"]);
+      }
+      if (!fields.length) return "";
+      return `<details class="event-details"><summary>活動與報名資訊</summary><dl>${fields.map(([label, value]) =>
+        `<dt>${esc(label)}</dt><dd>${label === "報名"
+          ? `<a href="${esc(safeUrl(e.registration_url))}" target="_blank" rel="noopener">報名頁面 ↗</a>`
+          : esc(value)}</dd>`
+      ).join("")}</dl></details>`;
+    }
+
     function eventCard(e, mode = "list") {
       const dateLabel = e.end_date && e.end_date !== e.date
         ? `${e.date.slice(5)}–${e.end_date.slice(5)}`
@@ -591,6 +626,7 @@
               <span class="meta-item">${esc(e.source)}</span>
               ${placeLabel(e) ? `<span class="meta-item" title="${esc(e.place)}">📍 ${esc(placeLabel(e))}</span>` : ""}
             </div>
+            ${eventDetails(e)}
           </div>
           <div class="actions"><button class="ics" data-ics="${esc(e.url)}">＋ 行事曆</button><a class="open" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">原站 ↗</a></div>
         </article>

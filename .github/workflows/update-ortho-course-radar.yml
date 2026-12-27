@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   update:
@@ -24,13 +25,11 @@ jobs:
         run: python -m pip install -r requirements-ortho-radar.txt
 
       - name: Fetch course data
-        run: python scripts/update_ortho_course_radar.py
+        run: python scripts/update_ortho_webinars.py
 
       - name: Commit updated data
         run: |
           generated_files=(
-            static/ortho-course-radar/events.js
-            static/ortho-course-radar/announcements.js
             static/ortho-course-radar/webinars.js
             static/ortho-course-radar/last-run.json
           )
@@ -41,5 +40,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "${generated_files[@]}"
-          git commit -m "Update ortho course radar data"
+          git commit -m "Update ortho course radar webinars"
           git push
+      - name: Deploy updated webinars
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref main
