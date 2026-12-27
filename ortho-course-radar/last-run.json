@@ -1,13 +1,14 @@
 {
-  "updated": "2026-11-22T09:10:58",
-  "events": 22,
-  "announcements": 20,
-  "webinars": 23,
+  "updated": "2026-12-28T00:59:24",
+  "events": 50,
+  "announcements": 19,
+  "webinars": 24,
   "errors": {},
   "not_configured_yet": [
     "各醫學中心骨科教育課程：多數已由 TOA 學術活動頁部分涵蓋",
     "Cadaver Lab / Simulation Center：多數已由 TOA 學術活動頁 keyword 部分涵蓋",
     "Resident Camp / Young Surgeon Forum / Fellowship announcement：需要指定可公開抓的入口頁",
     "ESSKA：目前公開頁 Cloudflare challenge，先不放進 weekly scraper"
-  ]
+  ],
+  "events_source": "weekly-monitor"
 }
